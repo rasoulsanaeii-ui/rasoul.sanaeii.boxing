@@ -12,12 +12,32 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SportsActivityLocation",
-        "@id": "https://rasoul-sanaeii-boxing.vercel.app/#boxing-club",
+        "@type": "Organization",
+        "@id": "https://rasoul-sanaeii-boxing.vercel.app/#organization",
         "name": "RASOUL SANAEII BOXING",
         "alternateName": "باشگاه بوکس سنائی",
         "url": "https://rasoul-sanaeii-boxing.vercel.app/",
+        "description": "برند آموزش تخصصی بوکس و آمادگی جسمانی زیر نظر مربی رسول سنائی در قروه، کردستان.",
+        "sameAs": [
+          "https://www.instagram.com/rasoul.sanaeii.boxing/"
+        ],
+        "founder": {
+          "@id": "https://rasoul-sanaeii-boxing.vercel.app/#coach"
+        },
+        "location": {
+          "@id": "https://rasoul-sanaeii-boxing.vercel.app/#boxing-club"
+        }
+      },
+      {
+        "@type": "SportsActivityLocation",
+        "@id": "https://rasoul-sanaeii-boxing.vercel.app/#boxing-club",
+        "name": "باشگاه بوکس سنائی",
+        "alternateName": "RASOUL SANAEII BOXING",
+        "url": "https://rasoul-sanaeii-boxing.vercel.app/",
         "description": "باشگاه آموزش بوکس و آمادگی جسمانی در قروه، کردستان، زیر نظر مربی رسول سنائی.",
+        "parentOrganization": {
+          "@id": "https://rasoul-sanaeii-boxing.vercel.app/#organization"
+        },
         "sport": "Boxing",
         "address": {
           "@type": "PostalAddress",
